@@ -6,7 +6,7 @@ Full-stack developer (MERN + Python/FastAPI) with 3.5+ years of hands-on experie
 
 - 🔧 [ConvertLinx](https://convertlinx.com) – 35+ free browser-based image, audio, video, text and developer tools ([source](https://github.com/ashfaqazad/convertlinx))
 - 📄 [PDFLinx](https://pdflinx.com) – online PDF tools platform
-- 🌐 [Portfolio](https://ashfaqdev.cloud) – my work and services
+- 🌐 [Portfolio](https://ashfaqdev.vercel.app) – my work and services
 
 ## 🛠️ Tech Stack
 
