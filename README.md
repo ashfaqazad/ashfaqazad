@@ -2,6 +2,8 @@
 
 Full-stack developer (MERN + Python/FastAPI) with 3.5+ years of hands-on experience. I build web apps, SaaS tools and AI agents.
 
+🔭 **Currently building:** AI agents
+
 ## 🚀 Projects
 
 - 🔧 [ConvertLinx](https://convertlinx.com) – 35+ free browser-based image, audio, video, text and developer tools ([source](https://github.com/ashfaqazad/convertlinx))
