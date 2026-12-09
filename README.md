@@ -20,4 +20,4 @@ Full-stack developer (MERN + Python/FastAPI) with 3.5+ years of hands-on experie
 
 ## 📫 Get in touch
 
-Available for freelance work. Check my portfolio: [ashfaqdev.cloud](https://ashfaqdev.cloud)
+Available for freelance work. Check my portfolio: [ashfaqdev.cloud](https://ashfaqdev.vercel.app)
